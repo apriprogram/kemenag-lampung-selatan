@@ -116,14 +116,14 @@ export function Dashboard() {
           </section>
 
           <Panel className="flex flex-col xl:col-span-5">
-            <PanelHeader title="Kunjungan 14 hari" subtitle="Pengunjung website per hari" action={<Legend items={[{ label: 'Kunjungan', color: '#2635D9' }]} />} />
+            <PanelHeader title="Kunjungan 14 hari" subtitle="Pengunjung website per hari" action={<Legend items={[{ label: 'Kunjungan', color: 'var(--brand)' }]} />} />
             <div className="flex items-center gap-3">
               <IconBox icon="activity" />
               <p className="text-[22px] font-semibold leading-none tracking-[-0.02em] tabular-nums sm:text-[30px]">{fmt(sum(activity, 'visits'))}</p>
               <DeltaPill tone={change < 0 ? 'danger' : 'success'}>{change > 0 ? '+' : ''}{change}%</DeltaPill>
             </div>
             <p className="mt-2 text-xs text-muted">Total kunjungan sepanjang waktu · <b className="font-semibold text-ink">{fmt(visitorStats.total)}</b></p>
-            <div className="mt-4 flex-1"><BarChart data={activity} series={[{ key: 'visits', label: 'Kunjungan', color: '#2635D9' }]} height={200} /></div>
+            <div className="mt-4 flex-1"><BarChart data={activity} series={[{ key: 'visits', label: 'Kunjungan', color: 'var(--brand)' }]} height={200} /></div>
           </Panel>
         </div>
 

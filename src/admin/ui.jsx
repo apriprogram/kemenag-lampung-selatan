@@ -128,12 +128,12 @@ export function StatTile({ title, icon, tone, value, suffix, delta, deltaTone, c
   );
 }
 
-export function Sparkline({ values, color = '#2635D9' }) {
+export function Sparkline({ values, color = 'var(--brand)' }) {
   const w = 120, h = 36, max = Math.max(1, ...values), min = Math.min(...values);
   const xy = values.map((v, i) => [(i / (values.length - 1)) * w, h - 4 - ((v - min) / (max - min || 1)) * (h - 8)]);
   let d = `M${xy[0][0]},${xy[0][1]}`;
   for (let i = 1; i < xy.length; i++) { const cx = (xy[i - 1][0] + xy[i][0]) / 2; d += ` C${cx},${xy[i - 1][1]} ${cx},${xy[i][1]} ${xy[i][0]},${xy[i][1]}`; }
-  return <svg viewBox={`0 0 ${w} ${h}`} preserveAspectRatio="none" className="block h-9 w-full overflow-visible" aria-hidden><path d={d} fill="none" stroke={color} strokeWidth="2.25" strokeLinecap="round" vectorEffect="non-scaling-stroke" /></svg>;
+  return <svg viewBox={`0 0 ${w} ${h}`} preserveAspectRatio="none" className="block h-9 w-full overflow-visible" aria-hidden><path d={d} fill="none" style={{ stroke: color }} strokeWidth="2.25" strokeLinecap="round" vectorEffect="non-scaling-stroke" /></svg>;
 }
 
 export function MiniBars({ values }) {

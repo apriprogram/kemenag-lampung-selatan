@@ -3,8 +3,8 @@ import Icon from './Icon';
 
 /** Pilihan tema warna. Disimpan di localStorage `palette`, diterapkan lewat atribut data-palette di <html>. */
 const PALETTES = [
-  { id: 'blue', name: 'Biru', desc: 'Royal & Electric Blue', meta: '#2635D9', swatch: ['#F7F8FC', '#3B46F2', '#2635D9', '#1B2452'] },
   { id: 'green', name: 'Hijau', desc: 'Mint, Lime & Forest', meta: '#012F13', swatch: ['#E2F0CC', '#8BC53D', '#012F13', '#011207'] },
+  { id: 'blue', name: 'Biru', desc: 'Royal & Electric Blue', meta: '#2635D9', swatch: ['#F7F8FC', '#3B46F2', '#2635D9', '#1B2452'] },
 ];
 
 export function applyPalette(id) {

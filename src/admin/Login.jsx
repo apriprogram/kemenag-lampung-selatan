@@ -70,7 +70,7 @@ export default function Login() {
               </div>
             </Field>
             <div className="flex items-center justify-between text-[13px]">
-              <label className="flex cursor-pointer items-center gap-2 text-ink-2"><input type="checkbox" className="size-4 accent-[#2635D9]" /> Ingat saya</label>
+              <label className="flex cursor-pointer items-center gap-2 text-ink-2"><input type="checkbox" className="size-4 accent-primary" /> Ingat saya</label>
               <button type="button" className="cursor-pointer font-medium text-primary hover:underline">Lupa kata sandi?</button>
             </div>
           </div>

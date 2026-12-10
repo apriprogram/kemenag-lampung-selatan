@@ -217,8 +217,8 @@ export default function SecurityAdmin() {
 
       <div className="mt-4 grid grid-cols-1 gap-4 xl:grid-cols-[2fr_1fr]">
         <Panel>
-          <PanelHeader title="Lalu lintas berbahaya 14 hari" subtitle="Lonjakan pada hari ke-10: percobaan brute force dari 3 IP" action={<Legend items={[{ label: 'Diblokir', color: '#2635D9' }, { label: 'Mencurigakan', color: '#3B46F2' }]} />} />
-          <BarChart data={days} series={[{ key: 'blocked', label: 'Diblokir', color: '#2635D9' }, { key: 'suspect', label: 'Mencurigakan', color: '#3B46F2' }]} height={200} />
+          <PanelHeader title="Lalu lintas berbahaya 14 hari" subtitle="Lonjakan pada hari ke-10: percobaan brute force dari 3 IP" action={<Legend items={[{ label: 'Diblokir', color: 'var(--brand)' }, { label: 'Mencurigakan', color: 'var(--brand-bright)' }]} />} />
+          <BarChart data={days} series={[{ key: 'blocked', label: 'Diblokir', color: 'var(--brand)' }, { key: 'suspect', label: 'Mencurigakan', color: 'var(--brand-bright)' }]} height={200} />
         </Panel>
         <Panel>
           <PanelHeader title="Jenis serangan" subtitle="Dari umpan langsung saat ini" />
